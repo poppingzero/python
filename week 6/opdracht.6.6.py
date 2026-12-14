@@ -3,3 +3,13 @@
         self.klant_id = klant_id
         self.naam = naam
         self.telefoonnummer = telefoonnummer
+def klantenlijst():
+    klanten = [
+        klant(1, "justin", "06132126"),
+        klant(2, "jayden", "06134987"),
+        klant(3, "jan", "06123798"),
+        klant(4, "bob", "06239232"),
+        klant(5, "piet", "06187893"),
+    ]
+    return klanten
+klantenlijst = klantenlijst()

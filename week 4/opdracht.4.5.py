@@ -1,4 +1,4 @@
-﻿i = 0
-while i <= 100:
-    print(i)
-    i=i+1
+﻿totaal = 1
+for getal in range(1, 101):
+    totaal += getal
+print(totaal)
