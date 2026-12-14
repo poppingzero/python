@@ -1,0 +1,3 @@
+﻿cijfers = [8, 15, 16, 25, 42]
+for item in cijfers:
+    print(item)
